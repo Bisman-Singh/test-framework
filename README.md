@@ -23,3 +23,5 @@ make clean    # Remove compiled files
 ## Requirements
 
 - Java 17+
+
+<sub><sup>Originally developed and tested locally during learning. Later organized and pushed to GitHub for portfolio visibility.</sup></sub>
